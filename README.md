@@ -6,7 +6,7 @@ Operator learning lab: learning the map from a permeability field $a(x,y)$ to th
 
 *One test case on the 32×32 grid, networks trained on 16×16 only. The colour scale is shared and saturates in yellow.*
 
-This started as a deep learning lab ([notebook](fno_darcy_flow.ipynb)). I then reran the comparison with five runs per setting, better tuned U-Nets and a simple reference: predict on the coarse grid, then interpolate. The results changed the conclusion of the lab. They are written up in a [4-page article](report/article_fno_darcy.pdf) (in French).
+This started as a deep learning lab ([notebook](fno_darcy_flow.ipynb)). I then reran the comparison with five runs per setting, better tuned U-Nets and a simple reference: predict on the coarse grid, then interpolate. The results changed the conclusion of the lab. They are written up in a [5-page article](report/article_fno_darcy.pdf) (in French).
 
 ## Results
 
